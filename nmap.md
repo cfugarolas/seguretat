@@ -35,6 +35,12 @@ Substitueix `192.168.1.0/24` pel rang de la teva xarxa. Si hi apareix un disposi
 
 La descoberta no sempre detecta tots els dispositius: un tallafoc, un equip apagat o l'aïllament de la xarxa Wi-Fi poden amagar-los.
 
+<!-- Secció de la primera pàgina -->
+
+<div style="page-break-after: always;"></div>
+
+<!-- Secció de la segona pàgina -->
+
 ## 3. Entendre els ports
 
 Els ports identifiquen punts de comunicació d'un dispositiu. Els intervals normalitzats són:
